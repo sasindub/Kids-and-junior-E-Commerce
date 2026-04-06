@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "1YB3db8DzKekKfp3JaHJ-"
+uri = "file://artifacts/kids-mall/public/hero.png"
+type = "image"
+title = "Hero banner with kids"
+
+[[generated]]
+id = "w89okyaow6YX8y_ZXNBKN"
+uri = "file://artifacts/kids-mall/public/teddy-bear.png"
+type = "image"
+title = "Teddy bear placeholder"
+
+[[generated]]
+id = "cJdsq0O-seoe_8h65CzE4"
+uri = "file://artifacts/kids-mall/public/baby-clothes.png"
+type = "image"
+title = "Baby clothes placeholder"
+
+[[generated]]
+id = "exQJ-RQBByAy6RLYCaqmz"
+uri = "file://artifacts/kids-mall/public/toys.png"
+type = "image"
+title = "Toys placeholder"
+
+[[generated]]
+id = "6Ef9wl1GfMRSpKGVdypp8"
+uri = "file://artifacts/kids-mall/public/baby-essentials.png"
+type = "image"
+title = "Baby essentials placeholder"

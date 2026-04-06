@@ -1,0 +1,86 @@
+I am building a simple e-commerce website using **Next.js + React** with a Node.js backend (or API routes) and a MongoDB or JSON-based data store.
+
+Project details:
+
+* Business name: **Kids & Junior Mall**
+* Location: **Mawanella, Sri Lanka**
+* Business type: Baby and kids shop (clothing, toys, essentials)
+* Contact:
+
+  * Phone: 074 325 7848
+  * Email: [kidsandjuniormall@gmail.com](mailto:kidsandjuniormall@gmail.com)
+* Social: Facebook and Instagram page available
+
+About the business:
+Kids & Junior Mall is a small retail shop that sells baby clothes, kids fashion items, toys, and baby essentials. The shop focuses on colorful, playful, and affordable products for children. The goal is to create a modern online store to display products and allow customers to place orders.
+
+What I want to build:
+A modern e-commerce website (without online payment for now), where customers can browse products, add them to a cart, and place an order that the admin can receive and manage.
+
+Main features:
+
+1. **Product categories:**
+
+   * Teddy Bears
+   * Baby Girl Clothes
+   * Baby Boy Clothes
+   * Toys
+   * Baby Essentials / Accessories
+
+2. **Customer side:**
+
+   * Home page with banner and featured products
+   * Product listing pages by category
+   * Product detail page with image, price, description
+   * Add to cart
+   * Checkout page (without payment)
+
+3. **Orders:**
+
+   * Customers can place orders without paying
+   * Admin receives order details via a dashboard or API
+   * Optional: email notification for new orders
+
+4. **Admin panel:**
+
+   * Add / edit / delete products
+   * Upload product images
+   * Manage categories
+   * View and manage orders
+
+5. **Design requirements:**
+
+   * Clean, modern baby/kids style
+   * Soft colors (light blue, pink, yellow, white)
+   * Mobile responsive
+   * Simple and user-friendly
+
+6. **Tools / Tech stack:**
+
+   * Next.js (React framework)
+   * Tailwind CSS or any UI library for styling
+   * Node.js / API routes for backend logic
+   * MongoDB or a JSON-based database
+   * Optional: React Query / SWR for API data fetching
+   * Optional: Admin dashboard library (like React Admin or custom panel)
+
+7. **Hosting / Deployment:**
+
+   * Use free hosting or a test subdomain for demo
+   * Deployment to Vercel / Netlify / Namecheap hosting (static + API support)
+
+What I need from you:
+
+* Step-by-step guidance to **set up a Next.js project** from scratch
+* Help creating **product listing pages and detail pages**
+* Guidance for **cart management and order placement**
+* Help designing **admin panel for CRUD of products and orders**
+* Help building a **modern, kid-friendly UI**
+* Step-by-step instructions suitable to finish **within 1 day**
+* Keep everything **simple, functional, and fast** (working demo first, advanced features later)
+
+Important:
+
+* Avoid overly complex configurations
+* Focus on a working demo
+* Guide me **step by step**, from project setup to final demo
